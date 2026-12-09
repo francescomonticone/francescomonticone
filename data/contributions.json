@@ -1,22 +1,22 @@
 {
   "username": "francescomonticone",
-  "generated_at": "2026-12-08T18:27:27Z",
+  "generated_at": "2026-12-09T20:59:29Z",
   "range": {
     "start": "2025-12-07",
+    "end": "2026-12-09"
+  },
+  "total_contributions": 148,
+  "active_days": 85,
+  "avg_per_active_day": 1.7,
+  "current_streak": {
+    "length": 78,
+    "start": "2026-09-22",
     "end": "2026-12-08"
   },
-  "total_contributions": 147,
-  "active_days": 84,
-  "avg_per_active_day": 1.8,
-  "current_streak": {
-    "length": 77,
-    "start": "2026-09-22",
-    "end": "2026-12-07"
-  },
   "longest_streak": {
-    "length": 77,
+    "length": 78,
     "start": "2026-09-22",
-    "end": "2026-12-07"
+    "end": "2026-12-08"
   },
   "best_day": {
     "date": "2026-07-16",
@@ -73,7 +73,7 @@
     },
     {
       "month": "2026-12",
-      "total": 10
+      "total": 11
     }
   ],
   "days": [
@@ -1543,6 +1543,10 @@
     },
     {
       "date": "2026-12-08",
+      "count": 1
+    },
+    {
+      "date": "2026-12-09",
       "count": 0
     }
   ]
